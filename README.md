@@ -60,7 +60,7 @@ Bean Pulze is a React Native mobile application built with Expo, designed to hel
 ### Installation
 1. Clone the repository:
    ```sh
-   git clone <repo-url>
+   git clone https://github.com/Radeee21/CoffeeBeans_Frontend.git
    cd CoffeeBeans_Frontend
    ```
 2. Install dependencies:
